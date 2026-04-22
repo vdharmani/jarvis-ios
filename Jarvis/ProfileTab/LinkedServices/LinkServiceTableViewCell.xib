@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="none" indentationWidth="10" rowHeight="83" id="KGk-i7-Jjw" customClass="LinkServiceTableViewCell" customModule="Jarvis" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="374" height="83"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="374" height="83"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="XvT-eL-nAM">
+                        <rect key="frame" x="0.0" y="0.0" width="374" height="83"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="appleHealth" translatesAutoresizingMaskIntoConstraints="NO" id="QF0-yZ-KEx">
+                                <rect key="frame" x="20" y="21.5" width="40" height="40"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="40" id="5Cw-hG-v1A"/>
+                                    <constraint firstAttribute="height" constant="40" id="YLm-Uv-WZy"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Wk4-II-gad">
+                                <rect key="frame" x="74" y="32" width="295" height="19.5"/>
+                                <attributedString key="attributedText">
+                                    <fragment content="Spotify">
+                                        <attributes>
+                                            <color key="NSColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="calibratedRGB"/>
+                                            <font key="NSFont" metaFont="system" size="16"/>
+                                            <font key="NSOriginalFont" size="16" name="NotoSerifMyanmar-SemiBold"/>
+                                            <paragraphStyle key="NSParagraphStyle" alignment="natural" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0"/>
+                                        </attributes>
+                                    </fragment>
+                                </attributedString>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="U3K-7k-e1X">
+                                <rect key="frame" x="20" y="82.5" width="349" height="0.5"/>
+                                <color key="backgroundColor" red="0.20392156862745098" green="0.24705882352941178" blue="0.28235294117647058" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="0.75" id="SiA-FB-EOe"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="U3K-7k-e1X" firstAttribute="leading" secondItem="QF0-yZ-KEx" secondAttribute="leading" id="8Yi-MV-cdB"/>
+                            <constraint firstItem="QF0-yZ-KEx" firstAttribute="centerY" secondItem="XvT-eL-nAM" secondAttribute="centerY" id="AC1-Dk-zHn"/>
+                            <constraint firstAttribute="bottom" secondItem="U3K-7k-e1X" secondAttribute="bottom" id="AoR-6a-Bfz"/>
+                            <constraint firstItem="Wk4-II-gad" firstAttribute="leading" secondItem="QF0-yZ-KEx" secondAttribute="trailing" constant="14" id="G9h-ai-R5t"/>
+                            <constraint firstItem="QF0-yZ-KEx" firstAttribute="leading" secondItem="XvT-eL-nAM" secondAttribute="leading" constant="20" id="JW0-0R-BE2"/>
+                            <constraint firstItem="Wk4-II-gad" firstAttribute="centerY" secondItem="QF0-yZ-KEx" secondAttribute="centerY" id="TJV-9y-Uqv"/>
+                            <constraint firstAttribute="trailing" secondItem="Wk4-II-gad" secondAttribute="trailing" constant="5" id="hRJ-wz-Hv2"/>
+                            <constraint firstItem="U3K-7k-e1X" firstAttribute="trailing" secondItem="Wk4-II-gad" secondAttribute="trailing" id="vbI-Lc-MUd"/>
+                        </constraints>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstAttribute="bottom" secondItem="XvT-eL-nAM" secondAttribute="bottom" id="4pB-QB-eHE"/>
+                    <constraint firstItem="XvT-eL-nAM" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" id="84x-5H-vAo"/>
+                    <constraint firstItem="XvT-eL-nAM" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" id="KJg-R8-PB4"/>
+                    <constraint firstAttribute="trailing" secondItem="XvT-eL-nAM" secondAttribute="trailing" id="Nll-3a-toa"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="linkImage" destination="QF0-yZ-KEx" id="uBb-94-D1E"/>
+                <outlet property="titleLbl" destination="Wk4-II-gad" id="dyH-9i-73E"/>
+            </connections>
+            <point key="canvasLocation" x="171.19999999999999" y="3.1484257871064472"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="appleHealth" width="40" height="40"/>
+    </resources>
+</document>

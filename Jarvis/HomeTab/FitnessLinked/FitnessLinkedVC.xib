@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="32700.99.1234" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22684"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="DMSans-Medium.ttf">
+            <string>DMSans-Medium</string>
+        </array>
+        <array key="Nunito-Bold.ttf">
+            <string>Nunito-Bold</string>
+        </array>
+        <array key="Nunito-Medium.ttf">
+            <string>Nunito-Medium</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="FitnessLinkedVC" customModule="Jarvis" customModuleProvider="target">
+            <connections>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Kak-MS-Mfz">
+                    <rect key="frame" x="0.0" y="20" width="375" height="647"/>
+                    <subviews>
+                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="tickImage" translatesAutoresizingMaskIntoConstraints="NO" id="XYl-jO-RCB">
+                            <rect key="frame" x="160.5" y="200" width="54" height="54"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="54" id="5Jk-0L-eJk"/>
+                                <constraint firstAttribute="width" constant="54" id="Yif-7K-MMB"/>
+                            </constraints>
+                        </imageView>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Fitness has been successfully linked" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="dPQ-B8-naP">
+                            <rect key="frame" x="50" y="264" width="275" height="60.5"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="60.333333333333314" id="kEI-tI-wrv"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" name="Nunito-Medium" family="Nunito" pointSize="22"/>
+                            <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Close this window to return to the service page" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Dnf-QE-MYn">
+                            <rect key="frame" x="20" y="332.5" width="335" height="18"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="18.333333333333314" id="QeO-aH-1RU"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" name="DMSans-Medium" family="DM Sans" pointSize="14"/>
+                            <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Rcn-Pp-rDt">
+                            <rect key="frame" x="20" y="552" width="335" height="65"/>
+                            <color key="backgroundColor" red="0.87655574079999998" green="0.1081647798" blue="0.14455804229999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="65" id="Ea6-fi-Nqe"/>
+                            </constraints>
+                            <state key="normal" title="Button"/>
+                            <buttonConfiguration key="configuration" style="plain" title="Close">
+                                <fontDescription key="titleFontDescription" name="Nunito-Bold" family="Nunito" pointSize="20"/>
+                                <color key="baseForegroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </buttonConfiguration>
+                            <userDefinedRuntimeAttributes>
+                                <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                    <real key="value" value="15"/>
+                                </userDefinedRuntimeAttribute>
+                            </userDefinedRuntimeAttributes>
+                            <connections>
+                                <action selector="btnClose:" destination="-1" eventType="touchUpInside" id="nE2-Ce-6Kv"/>
+                            </connections>
+                        </button>
+                        <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="wdN-Fv-nR3">
+                            <rect key="frame" x="20" y="365.5" width="335" height="71.5"/>
+                            <subviews>
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="&quot;Jarvis, play music by Badshah on Spotify&quot;" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="dHT-65-GMi">
+                                    <rect key="frame" x="0.0" y="0.0" width="335" height="20.5"/>
+                                    <fontDescription key="fontDescription" name="Nunito-Bold" family="Nunito" pointSize="15"/>
+                                    <color key="textColor" red="0.78026294709999999" green="0.78418278689999998" blue="0.79252272840000004" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                    <nil key="highlightedColor"/>
+                                </label>
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="&quot;Jarvis, play Bollywood playlist on Spotify&quot;" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="1oI-fH-2w0">
+                                    <rect key="frame" x="0.0" y="25.5" width="335" height="20.5"/>
+                                    <fontDescription key="fontDescription" name="Nunito-Bold" family="Nunito" pointSize="15"/>
+                                    <color key="textColor" red="0.78026294709999999" green="0.78418278689999998" blue="0.79252272840000004" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                    <nil key="highlightedColor"/>
+                                </label>
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="&quot;Jarvis, play Today’s Hits playlist on Spotify&quot;" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Ih4-wo-JXX">
+                                    <rect key="frame" x="0.0" y="51" width="335" height="20.5"/>
+                                    <fontDescription key="fontDescription" name="Nunito-Bold" family="Nunito" pointSize="15"/>
+                                    <color key="textColor" red="0.78026294709999999" green="0.78418278689999998" blue="0.79252272840000004" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                    <nil key="highlightedColor"/>
+                                </label>
+                            </subviews>
+                        </stackView>
+                    </subviews>
+                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstItem="wdN-Fv-nR3" firstAttribute="top" secondItem="Dnf-QE-MYn" secondAttribute="bottom" constant="15" id="1aG-j9-Gxp"/>
+                        <constraint firstAttribute="bottom" secondItem="Rcn-Pp-rDt" secondAttribute="bottom" constant="30" id="3Ld-Lj-gX0"/>
+                        <constraint firstItem="Dnf-QE-MYn" firstAttribute="leading" secondItem="Kak-MS-Mfz" secondAttribute="leading" constant="20" id="CRJ-Ln-Br1"/>
+                        <constraint firstItem="XYl-jO-RCB" firstAttribute="centerX" secondItem="Kak-MS-Mfz" secondAttribute="centerX" id="HT5-5r-DWd"/>
+                        <constraint firstAttribute="trailing" secondItem="dPQ-B8-naP" secondAttribute="trailing" constant="50" id="KkZ-Qz-7Cv"/>
+                        <constraint firstItem="Rcn-Pp-rDt" firstAttribute="leading" secondItem="Kak-MS-Mfz" secondAttribute="leading" constant="20" id="N33-8S-E9O"/>
+                        <constraint firstAttribute="trailing" secondItem="Dnf-QE-MYn" secondAttribute="trailing" constant="20" id="QnB-dX-fUZ"/>
+                        <constraint firstItem="Dnf-QE-MYn" firstAttribute="top" secondItem="dPQ-B8-naP" secondAttribute="bottom" constant="8" id="WhQ-we-pKA"/>
+                        <constraint firstItem="XYl-jO-RCB" firstAttribute="top" secondItem="Kak-MS-Mfz" secondAttribute="top" constant="200" id="Wjz-t9-2lr"/>
+                        <constraint firstAttribute="trailing" secondItem="Rcn-Pp-rDt" secondAttribute="trailing" constant="20" id="gxq-kg-c0p"/>
+                        <constraint firstAttribute="trailing" secondItem="wdN-Fv-nR3" secondAttribute="trailing" constant="20" id="lqf-a2-odj"/>
+                        <constraint firstItem="dPQ-B8-naP" firstAttribute="leading" secondItem="Kak-MS-Mfz" secondAttribute="leading" constant="50" id="m7f-eU-isX"/>
+                        <constraint firstItem="dPQ-B8-naP" firstAttribute="top" secondItem="XYl-jO-RCB" secondAttribute="bottom" constant="10" id="ubl-Aw-hVt"/>
+                        <constraint firstItem="wdN-Fv-nR3" firstAttribute="leading" secondItem="Kak-MS-Mfz" secondAttribute="leading" constant="20" id="y6k-tz-BWR"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="fnl-2z-Ty3"/>
+            <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="Kak-MS-Mfz" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="KzD-S7-llj"/>
+                <constraint firstAttribute="trailing" secondItem="Kak-MS-Mfz" secondAttribute="trailing" id="QDp-i5-4mk"/>
+                <constraint firstItem="Kak-MS-Mfz" firstAttribute="leading" secondItem="i5M-Pr-FkT" secondAttribute="leading" id="RLH-2o-IXS"/>
+                <constraint firstAttribute="bottom" secondItem="Kak-MS-Mfz" secondAttribute="bottom" id="U5T-IJ-c59"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="Kak-MS-Mfz" secondAttribute="trailing" id="h9c-YQ-6IJ"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="bottom" secondItem="Kak-MS-Mfz" secondAttribute="bottom" id="inF-3J-pgI"/>
+                <constraint firstItem="Kak-MS-Mfz" firstAttribute="top" secondItem="fnl-2z-Ty3" secondAttribute="top" id="sKZ-AA-cC0"/>
+            </constraints>
+            <point key="canvasLocation" x="49" y="-11"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="tickImage" width="54" height="54"/>
+    </resources>
+</document>

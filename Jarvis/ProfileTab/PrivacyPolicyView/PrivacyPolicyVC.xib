@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="DMSans-Medium.ttf">
+            <string>DMSans-Medium</string>
+        </array>
+        <array key="Nunito-VariableFont_wght.ttf">
+            <string>Nunito-Bold</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="PrivacyPolicyVC" customModule="Jarvis" customModuleProvider="target">
+            <connections>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="ARF-Fx-pqG">
+                    <rect key="frame" x="0.0" y="20" width="375" height="647"/>
+                    <subviews>
+                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="d6V-vp-7Pe">
+                            <rect key="frame" x="0.0" y="0.0" width="375" height="968"/>
+                            <subviews>
+                                <stackView opaque="NO" contentMode="scaleToFill" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="kry-fT-MO0">
+                                    <rect key="frame" x="20" y="10" width="335" height="40"/>
+                                    <subviews>
+                                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="QJn-Eq-bWM">
+                                            <rect key="frame" x="0.0" y="0.0" width="30" height="40"/>
+                                            <constraints>
+                                                <constraint firstAttribute="width" constant="30" id="uTF-DL-5SP"/>
+                                            </constraints>
+                                            <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                            <state key="normal" image="backBtn"/>
+                                            <connections>
+                                                <action selector="btnBackAction:" destination="-1" eventType="touchUpInside" id="wu1-w5-uvc"/>
+                                            </connections>
+                                        </button>
+                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Jbx-Iu-UoI">
+                                            <rect key="frame" x="35" y="0.0" width="300" height="40"/>
+                                            <attributedString key="attributedText">
+                                                <fragment content="Privacy Policy">
+                                                    <attributes>
+                                                        <color key="NSColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                        <font key="NSFont" metaFont="system" size="17"/>
+                                                    </attributes>
+                                                </fragment>
+                                            </attributedString>
+                                            <nil key="highlightedColor"/>
+                                        </label>
+                                    </subviews>
+                                    <constraints>
+                                        <constraint firstAttribute="height" constant="40" id="lhw-Mk-Kds"/>
+                                    </constraints>
+                                </stackView>
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Lorem Ipsum" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="LdN-7k-cA1">
+                                    <rect key="frame" x="20" y="79" width="335" height="27.5"/>
+                                    <fontDescription key="fontDescription" name="Nunito-Bold" family="Nunito" pointSize="20"/>
+                                    <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    <nil key="highlightedColor"/>
+                                </label>
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Wef-OA-fYX">
+                                    <rect key="frame" x="20" y="116.5" width="335" height="109.5"/>
+                                    <string key="text">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.</string>
+                                    <fontDescription key="fontDescription" name="DMSans-Medium" family="DM Sans" pointSize="14"/>
+                                    <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    <nil key="highlightedColor"/>
+                                </label>
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Lorem Ipsum is simply dummy text of the printing and typesetting industry." textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Zax-de-I59">
+                                    <rect key="frame" x="20" y="236" width="335" height="36.5"/>
+                                    <fontDescription key="fontDescription" name="DMSans-Medium" family="DM Sans" pointSize="14"/>
+                                    <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    <nil key="highlightedColor"/>
+                                </label>
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Lorem Ipsum" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="JrL-gW-nOq">
+                                    <rect key="frame" x="20" y="302.5" width="335" height="27.5"/>
+                                    <fontDescription key="fontDescription" name="Nunito-Bold" family="Nunito" pointSize="20"/>
+                                    <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    <nil key="highlightedColor"/>
+                                </label>
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="0IH-ft-O8x">
+                                    <rect key="frame" x="20" y="340" width="335" height="109.5"/>
+                                    <string key="text">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.</string>
+                                    <fontDescription key="fontDescription" name="DMSans-Medium" family="DM Sans" pointSize="14"/>
+                                    <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    <nil key="highlightedColor"/>
+                                </label>
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="y48-Fj-dqy">
+                                    <rect key="frame" x="20" y="459.5" width="335" height="109.5"/>
+                                    <string key="text">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.</string>
+                                    <fontDescription key="fontDescription" name="DMSans-Medium" family="DM Sans" pointSize="14"/>
+                                    <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    <nil key="highlightedColor"/>
+                                </label>
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="p8E-2V-AL5">
+                                    <rect key="frame" x="20" y="589.5" width="335" height="109.5"/>
+                                    <string key="text">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.</string>
+                                    <fontDescription key="fontDescription" name="DMSans-Medium" family="DM Sans" pointSize="14"/>
+                                    <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    <nil key="highlightedColor"/>
+                                </label>
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="QHr-GX-s9R">
+                                    <rect key="frame" x="20" y="709" width="335" height="109.5"/>
+                                    <string key="text">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.</string>
+                                    <fontDescription key="fontDescription" name="DMSans-Medium" family="DM Sans" pointSize="14"/>
+                                    <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    <nil key="highlightedColor"/>
+                                </label>
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="xs5-5e-sss">
+                                    <rect key="frame" x="20" y="828.5" width="335" height="109.5"/>
+                                    <string key="text">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.</string>
+                                    <fontDescription key="fontDescription" name="DMSans-Medium" family="DM Sans" pointSize="14"/>
+                                    <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    <nil key="highlightedColor"/>
+                                </label>
+                            </subviews>
+                            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <constraints>
+                                <constraint firstItem="QHr-GX-s9R" firstAttribute="top" secondItem="p8E-2V-AL5" secondAttribute="bottom" constant="10" id="1uB-3v-b0u"/>
+                                <constraint firstItem="0IH-ft-O8x" firstAttribute="trailing" secondItem="JrL-gW-nOq" secondAttribute="trailing" id="2it-Lt-p01"/>
+                                <constraint firstItem="QHr-GX-s9R" firstAttribute="leading" secondItem="p8E-2V-AL5" secondAttribute="leading" id="2rJ-ie-Tpg"/>
+                                <constraint firstItem="p8E-2V-AL5" firstAttribute="trailing" secondItem="y48-Fj-dqy" secondAttribute="trailing" id="5d9-ld-0wr"/>
+                                <constraint firstAttribute="bottom" secondItem="xs5-5e-sss" secondAttribute="bottom" constant="30" id="889-aX-A9t"/>
+                                <constraint firstItem="QHr-GX-s9R" firstAttribute="trailing" secondItem="p8E-2V-AL5" secondAttribute="trailing" id="9J3-Og-gsw"/>
+                                <constraint firstItem="kry-fT-MO0" firstAttribute="top" secondItem="d6V-vp-7Pe" secondAttribute="top" constant="10" id="FWB-ir-Rhj"/>
+                                <constraint firstItem="y48-Fj-dqy" firstAttribute="trailing" secondItem="0IH-ft-O8x" secondAttribute="trailing" id="GpJ-tK-IYJ"/>
+                                <constraint firstItem="Zax-de-I59" firstAttribute="leading" secondItem="Wef-OA-fYX" secondAttribute="leading" id="HiW-DH-BgY"/>
+                                <constraint firstItem="Zax-de-I59" firstAttribute="top" secondItem="Wef-OA-fYX" secondAttribute="bottom" constant="10" id="I11-j7-D5G"/>
+                                <constraint firstItem="LdN-7k-cA1" firstAttribute="leading" secondItem="kry-fT-MO0" secondAttribute="leading" id="IM4-T2-Zae"/>
+                                <constraint firstItem="JrL-gW-nOq" firstAttribute="top" secondItem="Zax-de-I59" secondAttribute="bottom" constant="30" id="KJL-An-iJp"/>
+                                <constraint firstItem="y48-Fj-dqy" firstAttribute="leading" secondItem="0IH-ft-O8x" secondAttribute="leading" id="Moi-73-UaT"/>
+                                <constraint firstItem="xs5-5e-sss" firstAttribute="leading" secondItem="QHr-GX-s9R" secondAttribute="leading" id="PkR-CT-rBE"/>
+                                <constraint firstItem="p8E-2V-AL5" firstAttribute="top" secondItem="y48-Fj-dqy" secondAttribute="bottom" constant="20.666666666666686" id="SjE-bz-4WP"/>
+                                <constraint firstItem="0IH-ft-O8x" firstAttribute="leading" secondItem="JrL-gW-nOq" secondAttribute="leading" id="V79-yn-dnU"/>
+                                <constraint firstItem="Wef-OA-fYX" firstAttribute="trailing" secondItem="LdN-7k-cA1" secondAttribute="trailing" id="Wvt-XS-iXR"/>
+                                <constraint firstAttribute="trailing" secondItem="kry-fT-MO0" secondAttribute="trailing" constant="20" id="Yh4-E5-W3e"/>
+                                <constraint firstItem="kry-fT-MO0" firstAttribute="leading" secondItem="d6V-vp-7Pe" secondAttribute="leading" constant="20" id="aOR-WJ-P02"/>
+                                <constraint firstItem="JrL-gW-nOq" firstAttribute="leading" secondItem="Zax-de-I59" secondAttribute="leading" id="aeD-jz-iIn"/>
+                                <constraint firstItem="p8E-2V-AL5" firstAttribute="leading" secondItem="y48-Fj-dqy" secondAttribute="leading" id="fTo-C3-wJQ"/>
+                                <constraint firstItem="Wef-OA-fYX" firstAttribute="leading" secondItem="LdN-7k-cA1" secondAttribute="leading" id="fg6-9Y-Gew"/>
+                                <constraint firstItem="0IH-ft-O8x" firstAttribute="top" secondItem="JrL-gW-nOq" secondAttribute="bottom" constant="10" id="fkZ-gC-3pI"/>
+                                <constraint firstItem="Wef-OA-fYX" firstAttribute="top" secondItem="LdN-7k-cA1" secondAttribute="bottom" constant="10" id="hSB-LP-rml"/>
+                                <constraint firstItem="Zax-de-I59" firstAttribute="trailing" secondItem="Wef-OA-fYX" secondAttribute="trailing" id="kWH-c5-tUC"/>
+                                <constraint firstItem="xs5-5e-sss" firstAttribute="trailing" secondItem="QHr-GX-s9R" secondAttribute="trailing" id="lyV-Up-vv9"/>
+                                <constraint firstItem="LdN-7k-cA1" firstAttribute="top" secondItem="kry-fT-MO0" secondAttribute="bottom" constant="29" id="q0k-hO-ujM"/>
+                                <constraint firstItem="xs5-5e-sss" firstAttribute="top" secondItem="QHr-GX-s9R" secondAttribute="bottom" constant="10" id="uXd-Sb-4qj"/>
+                                <constraint firstItem="JrL-gW-nOq" firstAttribute="trailing" secondItem="Zax-de-I59" secondAttribute="trailing" id="v5R-4c-kMg"/>
+                                <constraint firstItem="LdN-7k-cA1" firstAttribute="trailing" secondItem="kry-fT-MO0" secondAttribute="trailing" id="vDe-fi-Xzw"/>
+                                <constraint firstItem="y48-Fj-dqy" firstAttribute="top" secondItem="0IH-ft-O8x" secondAttribute="bottom" constant="10" id="wxB-EX-Via"/>
+                            </constraints>
+                        </view>
+                    </subviews>
+                    <constraints>
+                        <constraint firstItem="d6V-vp-7Pe" firstAttribute="width" secondItem="ARF-Fx-pqG" secondAttribute="width" id="0qE-5f-4f2"/>
+                        <constraint firstItem="d6V-vp-7Pe" firstAttribute="leading" secondItem="ARF-Fx-pqG" secondAttribute="leading" id="15W-It-Sge"/>
+                        <constraint firstAttribute="trailing" secondItem="d6V-vp-7Pe" secondAttribute="trailing" id="5ca-xA-VKd"/>
+                        <constraint firstItem="d6V-vp-7Pe" firstAttribute="top" secondItem="ARF-Fx-pqG" secondAttribute="top" id="F3A-5V-8Py"/>
+                        <constraint firstAttribute="bottom" secondItem="d6V-vp-7Pe" secondAttribute="bottom" id="Lch-b6-wOL"/>
+                        <constraint firstItem="d6V-vp-7Pe" firstAttribute="height" secondItem="ARF-Fx-pqG" secondAttribute="height" priority="250" id="RaR-Jh-UMs"/>
+                    </constraints>
+                </scrollView>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="fnl-2z-Ty3"/>
+            <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+            <constraints>
+                <constraint firstItem="ARF-Fx-pqG" firstAttribute="top" secondItem="fnl-2z-Ty3" secondAttribute="top" id="5bO-xH-gpW"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="bottom" secondItem="ARF-Fx-pqG" secondAttribute="bottom" id="ROw-ga-UeV"/>
+                <constraint firstItem="ARF-Fx-pqG" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="t3h-0t-yRM"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="ARF-Fx-pqG" secondAttribute="trailing" id="zzF-Tn-MLn"/>
+            </constraints>
+            <point key="canvasLocation" x="84.732824427480907" y="19.718309859154932"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="backBtn" width="10" height="15.5"/>
+    </resources>
+</document>

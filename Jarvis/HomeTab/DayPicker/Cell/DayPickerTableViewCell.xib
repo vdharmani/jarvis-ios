@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="24412" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24405"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="none" indentationWidth="10" rowHeight="199" id="KGk-i7-Jjw" customClass="DayPickerTableViewCell" customModule="Jarvis" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="611" height="199"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="611" height="199"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="RTG-yi-Baa">
+                        <rect key="frame" x="0.0" y="0.0" width="611" height="199"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" alignment="center" translatesAutoresizingMaskIntoConstraints="NO" id="wJX-vC-Tkp">
+                                <rect key="frame" x="15" y="6" width="581" height="186"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Zk9-cY-adA">
+                                        <rect key="frame" x="0.0" y="84.666666666666671" width="556" height="17"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <button opaque="NO" userInteractionEnabled="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="12r-1c-OjZ">
+                                        <rect key="frame" x="556" y="80.666666666666671" width="25" height="25"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="25" id="1hq-nL-6gS"/>
+                                            <constraint firstAttribute="width" constant="25" id="4YC-vc-YaT"/>
+                                        </constraints>
+                                        <color key="tintColor" red="1" green="0.0" blue="0.050980392159999999" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                        <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                        <state key="normal" image="checkmark.circle.fill" catalog="system"/>
+                                        <state key="selected" image="circle" catalog="system"/>
+                                    </button>
+                                </subviews>
+                            </stackView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="PH8-UX-FS3">
+                                <rect key="frame" x="0.0" y="198" width="611" height="1"/>
+                                <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="1" id="uqf-2n-Cbt"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="PH8-UX-FS3" firstAttribute="top" secondItem="wJX-vC-Tkp" secondAttribute="bottom" constant="6" id="4CV-Pe-za0"/>
+                            <constraint firstAttribute="trailing" secondItem="wJX-vC-Tkp" secondAttribute="trailing" constant="15" id="Gdb-iX-DYb"/>
+                            <constraint firstItem="wJX-vC-Tkp" firstAttribute="top" secondItem="RTG-yi-Baa" secondAttribute="top" constant="6" id="HKC-tH-27z"/>
+                            <constraint firstAttribute="trailing" secondItem="PH8-UX-FS3" secondAttribute="trailing" id="Tdk-br-P3m"/>
+                            <constraint firstItem="PH8-UX-FS3" firstAttribute="leading" secondItem="RTG-yi-Baa" secondAttribute="leading" id="VWc-Wd-P0w"/>
+                            <constraint firstAttribute="bottom" secondItem="PH8-UX-FS3" secondAttribute="bottom" id="hoc-hm-9k2"/>
+                            <constraint firstItem="wJX-vC-Tkp" firstAttribute="leading" secondItem="RTG-yi-Baa" secondAttribute="leading" constant="15" id="p4B-Ua-N5F"/>
+                        </constraints>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="RTG-yi-Baa" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" id="6kF-GV-KMg"/>
+                    <constraint firstAttribute="trailing" secondItem="RTG-yi-Baa" secondAttribute="trailing" id="Fuf-UJ-BUe"/>
+                    <constraint firstAttribute="bottom" secondItem="RTG-yi-Baa" secondAttribute="bottom" id="K3w-mc-CuJ"/>
+                    <constraint firstItem="RTG-yi-Baa" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" id="deW-o9-1eK"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <connections>
+                <outlet property="dayTitleLbl" destination="Zk9-cY-adA" id="CNR-I2-S3w"/>
+                <outlet property="selectedBtn" destination="12r-1c-OjZ" id="Mef-Et-fFB"/>
+            </connections>
+            <point key="canvasLocation" x="277.09923664122135" y="143.3098591549296"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="checkmark.circle.fill" catalog="system" width="128" height="123"/>
+        <image name="circle" catalog="system" width="128" height="123"/>
+    </resources>
+</document>

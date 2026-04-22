@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="none" indentationWidth="10" rowHeight="71" id="KGk-i7-Jjw" customClass="WeatherTableViewCell" customModule="Jarvis" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="364" height="71"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="364" height="71"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="dg2-6t-hgt">
+                        <rect key="frame" x="0.0" y="0.0" width="364" height="71"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="jd3-tg-89Y">
+                                <rect key="frame" x="20" y="25" width="64" height="21"/>
+                                <attributedString key="attributedText">
+                                    <fragment content="Tuesday">
+                                        <attributes>
+                                            <color key="NSColor" red="0.88705134389999996" green="0.8870514035" blue="0.88705134389999996" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                            <font key="NSFont" metaFont="system" size="17"/>
+                                        </attributes>
+                                    </fragment>
+                                </attributedString>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="sun" translatesAutoresizingMaskIntoConstraints="NO" id="6gg-6s-fBL">
+                                <rect key="frame" x="170" y="23.5" width="24" height="24"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="24" id="FuL-rK-jDk"/>
+                                    <constraint firstAttribute="width" constant="24" id="ccZ-DU-dki"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="yKM-wv-IAo">
+                                <rect key="frame" x="321" y="23.5" width="23" height="24"/>
+                                <attributedString key="attributedText">
+                                    <fragment content="22">
+                                        <attributes>
+                                            <color key="NSColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                            <font key="NSFont" metaFont="system" size="20"/>
+                                            <paragraphStyle key="NSParagraphStyle" alignment="natural" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0"/>
+                                        </attributes>
+                                    </fragment>
+                                </attributedString>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="g9P-Id-Qv0">
+                                <rect key="frame" x="345" y="23.5" width="6" height="8.5"/>
+                                <attributedString key="attributedText">
+                                    <fragment content="O">
+                                        <attributes>
+                                            <color key="NSColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                            <font key="NSFont" metaFont="system" size="7"/>
+                                        </attributes>
+                                    </fragment>
+                                </attributedString>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="mkG-fi-oJ8">
+                                <rect key="frame" x="281" y="23.5" width="20" height="24"/>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <attributedString key="attributedText">
+                                    <fragment content="17">
+                                        <attributes>
+                                            <color key="NSColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                            <font key="NSFont" metaFont="system" size="20"/>
+                                            <paragraphStyle key="NSParagraphStyle" alignment="natural" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0"/>
+                                        </attributes>
+                                    </fragment>
+                                </attributedString>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Apx-ug-bN3">
+                                <rect key="frame" x="302" y="23.5" width="6" height="8.5"/>
+                                <attributedString key="attributedText">
+                                    <fragment content="O">
+                                        <attributes>
+                                            <color key="NSColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                            <font key="NSFont" metaFont="system" size="7"/>
+                                        </attributes>
+                                    </fragment>
+                                </attributedString>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="jd3-tg-89Y" firstAttribute="leading" secondItem="dg2-6t-hgt" secondAttribute="leading" constant="20" id="BNO-jS-RtV"/>
+                            <constraint firstItem="mkG-fi-oJ8" firstAttribute="centerY" secondItem="yKM-wv-IAo" secondAttribute="centerY" id="COf-DE-lr0"/>
+                            <constraint firstItem="g9P-Id-Qv0" firstAttribute="top" secondItem="yKM-wv-IAo" secondAttribute="top" id="E0K-ex-9ly"/>
+                            <constraint firstItem="yKM-wv-IAo" firstAttribute="centerY" secondItem="dg2-6t-hgt" secondAttribute="centerY" id="E1d-U2-ITQ"/>
+                            <constraint firstItem="Apx-ug-bN3" firstAttribute="top" secondItem="mkG-fi-oJ8" secondAttribute="top" id="KKT-sW-f5O"/>
+                            <constraint firstItem="jd3-tg-89Y" firstAttribute="centerY" secondItem="dg2-6t-hgt" secondAttribute="centerY" id="UcP-sS-vbP"/>
+                            <constraint firstItem="Apx-ug-bN3" firstAttribute="trailing" secondItem="mkG-fi-oJ8" secondAttribute="trailing" constant="7" id="fBL-cl-T0y"/>
+                            <constraint firstItem="6gg-6s-fBL" firstAttribute="centerX" secondItem="dg2-6t-hgt" secondAttribute="centerX" id="g5w-PK-Ta3"/>
+                            <constraint firstItem="g9P-Id-Qv0" firstAttribute="trailing" secondItem="yKM-wv-IAo" secondAttribute="trailing" constant="7" id="jKF-En-3S3"/>
+                            <constraint firstAttribute="trailing" secondItem="yKM-wv-IAo" secondAttribute="trailing" constant="20" id="lqb-HU-5Kw"/>
+                            <constraint firstItem="yKM-wv-IAo" firstAttribute="leading" secondItem="mkG-fi-oJ8" secondAttribute="trailing" constant="20" id="qhS-mG-mjI"/>
+                            <constraint firstItem="6gg-6s-fBL" firstAttribute="centerY" secondItem="dg2-6t-hgt" secondAttribute="centerY" id="xbG-zI-7l7"/>
+                        </constraints>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="dg2-6t-hgt" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" id="Hsp-e1-sEi"/>
+                    <constraint firstAttribute="trailing" secondItem="dg2-6t-hgt" secondAttribute="trailing" id="LsT-4T-Nze"/>
+                    <constraint firstItem="dg2-6t-hgt" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" id="Zm9-4t-HBq"/>
+                    <constraint firstAttribute="bottom" secondItem="dg2-6t-hgt" secondAttribute="bottom" id="sBY-EO-Tkm"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <connections>
+                <outlet property="dayLbl" destination="jd3-tg-89Y" id="ztG-rL-RuX"/>
+                <outlet property="maxTempLbl" destination="yKM-wv-IAo" id="9QM-GZ-zZv"/>
+                <outlet property="minTempLbl" destination="mkG-fi-oJ8" id="AoI-Pf-lGH"/>
+                <outlet property="weatherImg" destination="6gg-6s-fBL" id="SF4-UP-9r8"/>
+            </connections>
+            <point key="canvasLocation" x="121.59999999999999" y="-4.0479760119940034"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="sun" width="146" height="146"/>
+    </resources>
+</document>

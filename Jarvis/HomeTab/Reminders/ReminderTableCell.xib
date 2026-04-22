@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="none" indentationWidth="10" rowHeight="126" id="KGk-i7-Jjw" customClass="ReminderTableCell" customModule="Jarvis" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="342" height="126"/>
+            <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="342" height="126"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="e8A-Se-m4D">
+                        <rect key="frame" x="20" y="0.0" width="302" height="126"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="kVE-mD-rE7">
+                                <rect key="frame" x="0.0" y="6.5" width="8" height="113"/>
+                                <color key="backgroundColor" red="1" green="0.7803921568627451" blue="0.792156862745098" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="8" id="Qoj-w7-I34"/>
+                                </constraints>
+                            </view>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="17r-m5-SrF">
+                                <rect key="frame" x="8" y="7" width="294" height="112"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="hna-9A-lda">
+                                        <rect key="frame" x="22" y="21" width="252" height="16"/>
+                                        <attributedString key="attributedText">
+                                            <fragment content="Meeting with Client">
+                                                <attributes>
+                                                    <color key="NSColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                                    <font key="NSFont" metaFont="system"/>
+                                                    <paragraphStyle key="NSParagraphStyle" alignment="left" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0" allowsDefaultTighteningForTruncation="NO"/>
+                                                </attributes>
+                                            </fragment>
+                                        </attributedString>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="OdH-6Z-zOp">
+                                        <rect key="frame" x="22" y="39" width="252" height="13.5"/>
+                                        <attributedString key="attributedText">
+                                            <fragment content="Redesign motion graphic">
+                                                <attributes>
+                                                    <color key="NSColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                    <font key="NSFont" metaFont="smallSystem"/>
+                                                    <paragraphStyle key="NSParagraphStyle" alignment="left" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0" allowsDefaultTighteningForTruncation="NO"/>
+                                                </attributes>
+                                            </fragment>
+                                        </attributedString>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="odU-Kl-mSV">
+                                        <rect key="frame" x="22" y="64.5" width="252" height="1"/>
+                                        <color key="backgroundColor" red="0.1693312824" green="0.19953781370000001" blue="0.22208011150000001" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="1" id="h8s-cE-F5Y"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Wjm-aY-lpT">
+                                        <rect key="frame" x="22" y="80.5" width="252" height="13.5"/>
+                                        <attributedString key="attributedText">
+                                            <fragment content="Today 11:25 PM">
+                                                <attributes>
+                                                    <color key="NSColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                    <font key="NSFont" metaFont="smallSystem"/>
+                                                    <paragraphStyle key="NSParagraphStyle" alignment="natural" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0"/>
+                                                </attributes>
+                                            </fragment>
+                                        </attributedString>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                                <color key="backgroundColor" red="0.079096443949999998" green="0.1071444377" blue="0.13665807250000001" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <constraints>
+                                    <constraint firstItem="Wjm-aY-lpT" firstAttribute="trailing" secondItem="odU-Kl-mSV" secondAttribute="trailing" id="9Vc-5g-MLN"/>
+                                    <constraint firstItem="odU-Kl-mSV" firstAttribute="top" secondItem="OdH-6Z-zOp" secondAttribute="bottom" constant="12" id="LvX-Xn-czR"/>
+                                    <constraint firstItem="Wjm-aY-lpT" firstAttribute="leading" secondItem="odU-Kl-mSV" secondAttribute="leading" id="Lyy-gU-VxZ"/>
+                                    <constraint firstItem="Wjm-aY-lpT" firstAttribute="top" secondItem="odU-Kl-mSV" secondAttribute="bottom" constant="15" id="Ydo-4h-weP"/>
+                                    <constraint firstAttribute="trailing" secondItem="OdH-6Z-zOp" secondAttribute="trailing" constant="20" id="dwV-4e-ifz"/>
+                                    <constraint firstItem="odU-Kl-mSV" firstAttribute="trailing" secondItem="OdH-6Z-zOp" secondAttribute="trailing" id="eEq-Vo-nD0"/>
+                                    <constraint firstItem="OdH-6Z-zOp" firstAttribute="leading" secondItem="hna-9A-lda" secondAttribute="leading" id="fiX-XS-D7e"/>
+                                    <constraint firstItem="odU-Kl-mSV" firstAttribute="leading" secondItem="OdH-6Z-zOp" secondAttribute="leading" id="hWh-OW-re9"/>
+                                    <constraint firstItem="OdH-6Z-zOp" firstAttribute="top" secondItem="hna-9A-lda" secondAttribute="bottom" constant="2" id="iP3-dv-cl2"/>
+                                    <constraint firstItem="hna-9A-lda" firstAttribute="top" secondItem="17r-m5-SrF" secondAttribute="top" constant="21" id="nsn-fS-gq5"/>
+                                    <constraint firstItem="hna-9A-lda" firstAttribute="leading" secondItem="17r-m5-SrF" secondAttribute="leading" constant="22" id="pgo-iB-O3A"/>
+                                    <constraint firstAttribute="trailing" secondItem="hna-9A-lda" secondAttribute="trailing" constant="20" id="yWj-aN-8IF"/>
+                                </constraints>
+                            </view>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="kVE-mD-rE7" firstAttribute="centerY" secondItem="e8A-Se-m4D" secondAttribute="centerY" id="7xE-Oc-PlC"/>
+                            <constraint firstItem="17r-m5-SrF" firstAttribute="leading" secondItem="kVE-mD-rE7" secondAttribute="trailing" id="Fu0-z5-Fic"/>
+                            <constraint firstItem="17r-m5-SrF" firstAttribute="top" secondItem="e8A-Se-m4D" secondAttribute="top" constant="7" id="OOe-WC-E5Y"/>
+                            <constraint firstAttribute="bottom" secondItem="17r-m5-SrF" secondAttribute="bottom" constant="7" id="QFO-HP-LCk"/>
+                            <constraint firstItem="kVE-mD-rE7" firstAttribute="leading" secondItem="e8A-Se-m4D" secondAttribute="leading" id="elj-5m-xu0"/>
+                            <constraint firstAttribute="trailing" secondItem="17r-m5-SrF" secondAttribute="trailing" id="kDC-eh-iXi"/>
+                            <constraint firstItem="kVE-mD-rE7" firstAttribute="height" secondItem="e8A-Se-m4D" secondAttribute="height" multiplier="0.9" id="qsM-8m-M6T"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                <real key="value" value="24"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="e8A-Se-m4D" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" id="Gur-Jr-V7v"/>
+                    <constraint firstAttribute="bottom" secondItem="e8A-Se-m4D" secondAttribute="bottom" id="keo-GT-JvX"/>
+                    <constraint firstItem="e8A-Se-m4D" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="20" id="mjV-Fm-AR5"/>
+                    <constraint firstAttribute="trailing" secondItem="e8A-Se-m4D" secondAttribute="trailing" constant="20" id="mxc-jw-BPe"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <connections>
+                <outlet property="colorView" destination="kVE-mD-rE7" id="QPC-Fq-UsL"/>
+                <outlet property="dateLbl" destination="Wjm-aY-lpT" id="xaw-Vx-jMx"/>
+                <outlet property="detailLbl" destination="OdH-6Z-zOp" id="SwM-70-I7X"/>
+                <outlet property="titleLbl" destination="hna-9A-lda" id="cA9-Rd-H1B"/>
+            </connections>
+            <point key="canvasLocation" x="-182.40000000000001" y="6.2968515742128943"/>
+        </tableViewCell>
+    </objects>
+</document>

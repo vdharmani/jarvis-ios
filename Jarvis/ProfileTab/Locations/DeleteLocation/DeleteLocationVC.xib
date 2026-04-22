@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="DeleteLocationVC" customModule="Jarvis" customModuleProvider="target">
+            <connections>
+                <outlet property="deleteTableView" destination="tqg-ER-BFU" id="9oY-R7-eVx"/>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="JcN-3v-a6E">
+                    <rect key="frame" x="0.0" y="20" width="375" height="60"/>
+                    <subviews>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="xwR-1e-Qur">
+                            <rect key="frame" x="19" y="15" width="30" height="30"/>
+                            <constraints>
+                                <constraint firstAttribute="width" constant="30" id="5Yg-By-Wmp"/>
+                                <constraint firstAttribute="height" constant="30" id="y6t-zO-LNN"/>
+                            </constraints>
+                            <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                            <state key="normal" image="backBtn"/>
+                            <connections>
+                                <action selector="btnBAck:" destination="-1" eventType="touchUpInside" id="giE-fL-j73"/>
+                            </connections>
+                        </button>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="PNZ-uG-HZh">
+                            <rect key="frame" x="54" y="19.5" width="316" height="21.5"/>
+                            <attributedString key="attributedText">
+                                <fragment content="Your  Location">
+                                    <attributes>
+                                        <color key="NSColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <font key="NSFont" metaFont="system" size="18"/>
+                                        <paragraphStyle key="NSParagraphStyle" alignment="natural" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0"/>
+                                    </attributes>
+                                </fragment>
+                            </attributedString>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" hasAttributedTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="aod-iP-73s">
+                            <rect key="frame" x="314" y="14" width="41" height="32.5"/>
+                            <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                            <state key="normal">
+                                <attributedString key="attributedTitle">
+                                    <fragment content="Done">
+                                        <attributes>
+                                            <color key="NSColor" name="textColor" catalog="System" colorSpace="catalog"/>
+                                            <font key="NSFont" metaFont="system" size="17"/>
+                                        </attributes>
+                                    </fragment>
+                                </attributedString>
+                            </state>
+                            <connections>
+                                <action selector="btnDone:" destination="-1" eventType="touchUpInside" id="SKE-3n-IBQ"/>
+                            </connections>
+                        </button>
+                    </subviews>
+                    <viewLayoutGuide key="safeArea" id="4EF-Wn-49N"/>
+                    <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="60" id="DIv-D4-rwn"/>
+                        <constraint firstItem="aod-iP-73s" firstAttribute="centerY" secondItem="4EF-Wn-49N" secondAttribute="centerY" id="U8D-O6-ag6"/>
+                        <constraint firstItem="xwR-1e-Qur" firstAttribute="leading" secondItem="JcN-3v-a6E" secondAttribute="leading" constant="19" id="aRE-Wp-swa"/>
+                        <constraint firstItem="4EF-Wn-49N" firstAttribute="trailing" secondItem="PNZ-uG-HZh" secondAttribute="trailing" constant="5" id="bU5-KX-C4V"/>
+                        <constraint firstItem="xwR-1e-Qur" firstAttribute="centerY" secondItem="JcN-3v-a6E" secondAttribute="centerY" id="lYN-bi-YC0"/>
+                        <constraint firstItem="PNZ-uG-HZh" firstAttribute="leading" secondItem="xwR-1e-Qur" secondAttribute="trailing" constant="5" id="mSp-Ur-Wsh"/>
+                        <constraint firstItem="4EF-Wn-49N" firstAttribute="trailing" secondItem="aod-iP-73s" secondAttribute="trailing" constant="20" id="oev-B5-xz1"/>
+                        <constraint firstItem="PNZ-uG-HZh" firstAttribute="centerY" secondItem="xwR-1e-Qur" secondAttribute="centerY" id="qex-Aj-tQ6"/>
+                    </constraints>
+                </view>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="CSO-8d-36N">
+                    <rect key="frame" x="20" y="80" width="335" height="47"/>
+                    <attributedString key="attributedText">
+                        <fragment content="Saved addresses are used for Jarvis features such as commute time, traffic and navigation.">
+                            <attributes>
+                                <color key="NSColor" red="1" green="1" blue="1" alpha="1" colorSpace="calibratedRGB"/>
+                                <font key="NSFont" metaFont="system" size="15"/>
+                                <paragraphStyle key="NSParagraphStyle" alignment="natural" lineBreakMode="wordWrapping" baseWritingDirection="natural" lineHeightMultiple="1.3" tighteningFactorForTruncation="0.0"/>
+                            </attributes>
+                        </fragment>
+                    </attributedString>
+                    <nil key="highlightedColor"/>
+                </label>
+                <tableView clipsSubviews="YES" contentMode="scaleToFill" bounces="NO" showsHorizontalScrollIndicator="NO" showsVerticalScrollIndicator="NO" bouncesZoom="NO" style="grouped" separatorStyle="none" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="18" estimatedSectionHeaderHeight="-1" sectionFooterHeight="18" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="tqg-ER-BFU">
+                    <rect key="frame" x="0.0" y="157" width="375" height="510"/>
+                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                </tableView>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="fnl-2z-Ty3"/>
+            <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="bottom" secondItem="tqg-ER-BFU" secondAttribute="bottom" id="2CX-je-hXV"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="JcN-3v-a6E" secondAttribute="trailing" id="DlA-DG-vXw"/>
+                <constraint firstItem="tqg-ER-BFU" firstAttribute="top" secondItem="CSO-8d-36N" secondAttribute="bottom" constant="30" id="IFz-3r-8dT"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="CSO-8d-36N" secondAttribute="trailing" constant="20" id="NKl-eE-DfB"/>
+                <constraint firstItem="JcN-3v-a6E" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="Tjt-HK-Dxa"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="tqg-ER-BFU" secondAttribute="trailing" id="YGm-fQ-4m2"/>
+                <constraint firstItem="CSO-8d-36N" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" constant="20" id="eca-B4-QWN"/>
+                <constraint firstItem="CSO-8d-36N" firstAttribute="top" secondItem="JcN-3v-a6E" secondAttribute="bottom" id="fGY-6J-06U"/>
+                <constraint firstItem="JcN-3v-a6E" firstAttribute="top" secondItem="fnl-2z-Ty3" secondAttribute="top" id="fLH-dg-2qX"/>
+                <constraint firstItem="tqg-ER-BFU" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="mZd-NM-qBl"/>
+            </constraints>
+            <point key="canvasLocation" x="51" y="-11"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="backBtn" width="10" height="15.5"/>
+    </resources>
+</document>

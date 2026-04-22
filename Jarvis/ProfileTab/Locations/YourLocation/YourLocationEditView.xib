@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB" customClass="YourLocationEditView" customModule="Jarvis">
+            <rect key="frame" x="0.0" y="0.0" width="467" height="90"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="lim-SZ-kMd">
+                    <rect key="frame" x="0.0" y="0.0" width="467" height="90"/>
+                    <subviews>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="kPy-I3-LnC">
+                            <rect key="frame" x="22" y="33" width="425" height="24"/>
+                            <attributedString key="attributedText">
+                                <fragment content="Home Address">
+                                    <attributes>
+                                        <color key="NSColor" red="0.91786712410000004" green="0.2007841766" blue="0.15337723489999999" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                        <font key="NSFont" metaFont="system" size="20"/>
+                                        <paragraphStyle key="NSParagraphStyle" alignment="natural" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0"/>
+                                    </attributes>
+                                </fragment>
+                            </attributedString>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Add" translatesAutoresizingMaskIntoConstraints="NO" id="map-vw-Row">
+                            <rect key="frame" x="419" y="31" width="28" height="28"/>
+                            <constraints>
+                                <constraint firstAttribute="width" constant="28" id="FbB-4A-3rC"/>
+                                <constraint firstAttribute="height" constant="28" id="UxC-y7-PXK"/>
+                            </constraints>
+                        </imageView>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="fNL-C6-f1F">
+                            <rect key="frame" x="419" y="31" width="28" height="28"/>
+                            <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                        </button>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Lw3-2G-u0p">
+                            <rect key="frame" x="22" y="89" width="425" height="1"/>
+                            <color key="backgroundColor" red="0.20392156862745098" green="0.24705882352941178" blue="0.28235294117647058" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="1" id="4jf-nH-h04"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                            <nil key="textColor"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                    </subviews>
+                    <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstItem="kPy-I3-LnC" firstAttribute="centerY" secondItem="lim-SZ-kMd" secondAttribute="centerY" id="EBv-rQ-Qtp"/>
+                        <constraint firstItem="Lw3-2G-u0p" firstAttribute="trailing" secondItem="map-vw-Row" secondAttribute="trailing" id="HM4-c3-kHx"/>
+                        <constraint firstItem="Lw3-2G-u0p" firstAttribute="leading" secondItem="kPy-I3-LnC" secondAttribute="leading" id="T1K-M9-d0y"/>
+                        <constraint firstItem="fNL-C6-f1F" firstAttribute="top" secondItem="map-vw-Row" secondAttribute="top" id="cWH-SQ-O4G"/>
+                        <constraint firstAttribute="bottom" secondItem="Lw3-2G-u0p" secondAttribute="bottom" id="cYa-2B-D05"/>
+                        <constraint firstAttribute="trailing" secondItem="map-vw-Row" secondAttribute="trailing" constant="20" id="jIE-MU-ZWV"/>
+                        <constraint firstAttribute="trailing" secondItem="kPy-I3-LnC" secondAttribute="trailing" constant="20" id="kbP-zS-lve"/>
+                        <constraint firstItem="kPy-I3-LnC" firstAttribute="leading" secondItem="lim-SZ-kMd" secondAttribute="leading" constant="22" id="m0h-QM-LHL"/>
+                        <constraint firstItem="fNL-C6-f1F" firstAttribute="trailing" secondItem="map-vw-Row" secondAttribute="trailing" id="nc8-lb-1Xb"/>
+                        <constraint firstItem="fNL-C6-f1F" firstAttribute="bottom" secondItem="map-vw-Row" secondAttribute="bottom" id="pEY-nz-0vS"/>
+                        <constraint firstItem="map-vw-Row" firstAttribute="centerY" secondItem="lim-SZ-kMd" secondAttribute="centerY" id="qp1-gC-68z"/>
+                        <constraint firstItem="fNL-C6-f1F" firstAttribute="leading" secondItem="map-vw-Row" secondAttribute="leading" id="xnz-4e-m9i"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="vUN-kp-3ea"/>
+            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+            <constraints>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="trailing" secondItem="lim-SZ-kMd" secondAttribute="trailing" id="Tg7-MA-79U"/>
+                <constraint firstItem="lim-SZ-kMd" firstAttribute="leading" secondItem="vUN-kp-3ea" secondAttribute="leading" id="aka-e3-vO7"/>
+                <constraint firstAttribute="bottom" secondItem="lim-SZ-kMd" secondAttribute="bottom" id="kHy-6l-HAa"/>
+                <constraint firstItem="lim-SZ-kMd" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" id="mzf-I0-eXJ"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <connections>
+                <outlet property="btnAdd" destination="fNL-C6-f1F" id="s14-7e-xlY"/>
+                <outlet property="titleLbl" destination="kPy-I3-LnC" id="Y4r-GI-7Jd"/>
+            </connections>
+            <point key="canvasLocation" x="330.39999999999998" y="-276.1619190404798"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="Add" width="28" height="28"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

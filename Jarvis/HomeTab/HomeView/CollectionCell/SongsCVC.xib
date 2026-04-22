@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="24412" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24405"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="DMSans-Medium.ttf">
+            <string>DMSans-Medium</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="SongsCVC" id="gTV-IL-0wX" customClass="SongsCVC" customModule="Jarvis" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="263" height="293"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="263" height="293"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="O1v-dh-EnP">
+                        <rect key="frame" x="0.0" y="0.0" width="263" height="293"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Perfect" translatesAutoresizingMaskIntoConstraints="NO" id="mi0-we-Oed">
+                                <rect key="frame" x="10" y="0.0" width="243" height="137"/>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                        <real key="value" value="10"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </imageView>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="2" translatesAutoresizingMaskIntoConstraints="NO" id="QWo-qy-u4A">
+                                <rect key="frame" x="10" y="147" width="243" height="39"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="252" verticalCompressionResistancePriority="751" text="Perfect" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="4k4-FH-aId">
+                                        <rect key="frame" x="0.0" y="0.0" width="243" height="19.666666666666668"/>
+                                        <fontDescription key="fontDescription" name="DMSans-Medium" family="DM Sans" pointSize="15"/>
+                                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Ed Sheeran eedcvdc sdc sd csd c sdc sd cs dc sdc sd v sdf" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="AOx-HH-zyC">
+                                        <rect key="frame" x="0.0" y="21.666666666666657" width="243" height="17.333333333333329"/>
+                                        <fontDescription key="fontDescription" name="DMSans-Medium" family="DM Sans" pointSize="13"/>
+                                        <color key="textColor" white="0.66666666669999997" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="39" id="bl1-TR-qNu"/>
+                                </constraints>
+                            </stackView>
+                        </subviews>
+                        <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="QWo-qy-u4A" firstAttribute="trailing" secondItem="mi0-we-Oed" secondAttribute="trailing" id="2L9-m0-eIO"/>
+                            <constraint firstItem="mi0-we-Oed" firstAttribute="leading" secondItem="O1v-dh-EnP" secondAttribute="leading" constant="10" id="3um-u6-4cO"/>
+                            <constraint firstAttribute="bottom" relation="greaterThanOrEqual" secondItem="QWo-qy-u4A" secondAttribute="bottom" id="6tu-AX-ONj"/>
+                            <constraint firstItem="QWo-qy-u4A" firstAttribute="leading" secondItem="mi0-we-Oed" secondAttribute="leading" id="E1d-JM-fut"/>
+                            <constraint firstAttribute="trailing" secondItem="mi0-we-Oed" secondAttribute="trailing" constant="10" id="XYQ-0a-vOo"/>
+                            <constraint firstItem="mi0-we-Oed" firstAttribute="top" secondItem="O1v-dh-EnP" secondAttribute="top" id="dtb-JF-8VY"/>
+                            <constraint firstItem="QWo-qy-u4A" firstAttribute="top" secondItem="mi0-we-Oed" secondAttribute="bottom" constant="10" id="kr3-Hf-XmX"/>
+                        </constraints>
+                    </view>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <constraints>
+                <constraint firstItem="O1v-dh-EnP" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="fNg-wH-MN5"/>
+                <constraint firstAttribute="bottom" secondItem="O1v-dh-EnP" secondAttribute="bottom" id="qdC-Cq-Vnu"/>
+                <constraint firstItem="O1v-dh-EnP" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="vbG-6e-o6R"/>
+                <constraint firstAttribute="trailing" secondItem="O1v-dh-EnP" secondAttribute="trailing" id="xlK-V2-fIf"/>
+            </constraints>
+            <size key="customSize" width="263" height="293"/>
+            <connections>
+                <outlet property="lblMusicName" destination="4k4-FH-aId" id="idU-UG-hcZ"/>
+                <outlet property="lblSinger" destination="AOx-HH-zyC" id="Tal-X5-djI"/>
+                <outlet property="musicImage" destination="mi0-we-Oed" id="3uh-3U-Dsl"/>
+            </connections>
+            <point key="canvasLocation" x="107.63358778625954" y="4.5774647887323949"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="Perfect" width="137" height="137"/>
+    </resources>
+</document>

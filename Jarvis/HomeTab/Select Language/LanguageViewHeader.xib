@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="32700.99.1234" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22684"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB" customClass="LanguageViewHeader" customModule="Jarvis" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="487" height="116"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="2IL-oX-iSF">
+                    <rect key="frame" x="0.0" y="0.0" width="487" height="116"/>
+                    <subviews>
+                        <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="ZWp-L8-jOP">
+                            <rect key="frame" x="0.0" y="0.0" width="487" height="116"/>
+                            <subviews>
+                                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="6HV-3k-tOA">
+                                    <rect key="frame" x="0.0" y="0.0" width="487" height="36"/>
+                                    <subviews>
+                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="cWk-08-CNt">
+                                            <rect key="frame" x="30" y="8.5" width="176" height="19.5"/>
+                                            <attributedString key="attributedText">
+                                                <fragment content="SUPPORTED LANGUAGES">
+                                                    <attributes>
+                                                        <color key="NSColor" red="0.7803921568627451" green="0.78431372549019607" blue="0.792156862745098" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                                        <font key="NSFont" size="14" name="Nunito-Bold"/>
+                                                        <paragraphStyle key="NSParagraphStyle" alignment="natural" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0"/>
+                                                    </attributes>
+                                                </fragment>
+                                            </attributedString>
+                                            <nil key="highlightedColor"/>
+                                        </label>
+                                    </subviews>
+                                    <color key="backgroundColor" red="0.3190743029" green="0.33246946329999999" blue="0.35278838870000001" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                    <constraints>
+                                        <constraint firstItem="cWk-08-CNt" firstAttribute="leading" secondItem="6HV-3k-tOA" secondAttribute="leading" constant="30" id="GWV-0P-ShK"/>
+                                        <constraint firstAttribute="height" constant="36" id="QKR-Yt-ws0"/>
+                                        <constraint firstItem="cWk-08-CNt" firstAttribute="centerY" secondItem="6HV-3k-tOA" secondAttribute="centerY" id="wVp-SM-Wns"/>
+                                    </constraints>
+                                </view>
+                                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="VyD-3o-It0">
+                                    <rect key="frame" x="0.0" y="36" width="487" height="80"/>
+                                    <subviews>
+                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="H1b-42-3DG">
+                                            <rect key="frame" x="30" y="10" width="442" height="60"/>
+                                            <attributedString key="attributedText">
+                                                <fragment content="These languages are not fully supported in your country. Some Jarvis features and content may be unavailable.">
+                                                    <attributes>
+                                                        <color key="NSColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                                        <font key="NSFont" size="16" name="DMSans24pt-Medium"/>
+                                                        <real key="NSKern" value="0.0"/>
+                                                        <paragraphStyle key="NSParagraphStyle" alignment="left" lineBreakMode="wordWrapping" baseWritingDirection="leftToRight" defaultTabInterval="36" tighteningFactorForTruncation="0.0">
+                                                            <tabStops/>
+                                                        </paragraphStyle>
+                                                        <color key="NSStrokeColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                        <real key="NSStrokeWidth" value="0.0"/>
+                                                    </attributes>
+                                                </fragment>
+                                            </attributedString>
+                                            <nil key="highlightedColor"/>
+                                        </label>
+                                    </subviews>
+                                    <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    <constraints>
+                                        <constraint firstItem="H1b-42-3DG" firstAttribute="top" secondItem="VyD-3o-It0" secondAttribute="top" constant="10" id="4UO-Jy-foR"/>
+                                        <constraint firstAttribute="trailing" secondItem="H1b-42-3DG" secondAttribute="trailing" constant="15" id="PFm-OM-GdU"/>
+                                        <constraint firstItem="H1b-42-3DG" firstAttribute="leading" secondItem="VyD-3o-It0" secondAttribute="leading" constant="30" id="eg3-L3-sWe"/>
+                                        <constraint firstAttribute="bottom" secondItem="H1b-42-3DG" secondAttribute="bottom" constant="10" id="sUE-FI-Ces"/>
+                                    </constraints>
+                                </view>
+                            </subviews>
+                        </stackView>
+                    </subviews>
+                    <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstAttribute="bottom" secondItem="ZWp-L8-jOP" secondAttribute="bottom" id="8tN-Ws-6Xx"/>
+                        <constraint firstItem="ZWp-L8-jOP" firstAttribute="top" secondItem="2IL-oX-iSF" secondAttribute="top" id="K4T-PA-9am"/>
+                        <constraint firstAttribute="trailing" secondItem="ZWp-L8-jOP" secondAttribute="trailing" id="Zmx-ub-58M"/>
+                        <constraint firstItem="ZWp-L8-jOP" firstAttribute="leading" secondItem="2IL-oX-iSF" secondAttribute="leading" id="wvv-wA-oxu"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="vUN-kp-3ea"/>
+            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+            <constraints>
+                <constraint firstAttribute="bottom" secondItem="2IL-oX-iSF" secondAttribute="bottom" id="0JJ-UQ-aRV"/>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="trailing" secondItem="2IL-oX-iSF" secondAttribute="trailing" id="1gW-qM-hNH"/>
+                <constraint firstItem="2IL-oX-iSF" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" id="HTl-aY-4Mu"/>
+                <constraint firstItem="2IL-oX-iSF" firstAttribute="leading" secondItem="vUN-kp-3ea" secondAttribute="leading" id="IMu-l7-iVS"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <connections>
+                <outlet property="detailView" destination="VyD-3o-It0" id="vor-Y5-FP6"/>
+                <outlet property="titleLbll" destination="cWk-08-CNt" id="JmQ-mC-Vrv"/>
+            </connections>
+            <point key="canvasLocation" x="154.40000000000001" y="-259.97001499250376"/>
+        </view>
+    </objects>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

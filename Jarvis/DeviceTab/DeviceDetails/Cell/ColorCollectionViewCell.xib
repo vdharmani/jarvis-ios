@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" id="gTV-IL-0wX" customClass="ColorCollectionViewCell" customModule="Jarvis" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="227" height="170"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="227" height="170"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Mov-x9-bli">
+                        <rect key="frame" x="5" y="5" width="217" height="160"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="AOX-Sr-quy">
+                                <rect key="frame" x="0.0" y="0.0" width="217" height="160"/>
+                            </imageView>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstAttribute="trailing" secondItem="AOX-Sr-quy" secondAttribute="trailing" id="eud-wj-bg9"/>
+                            <constraint firstItem="AOX-Sr-quy" firstAttribute="leading" secondItem="Mov-x9-bli" secondAttribute="leading" id="lLe-st-6H6"/>
+                            <constraint firstItem="AOX-Sr-quy" firstAttribute="top" secondItem="Mov-x9-bli" secondAttribute="top" id="oj5-Up-Z2X"/>
+                            <constraint firstAttribute="bottom" secondItem="AOX-Sr-quy" secondAttribute="bottom" id="xmi-0O-DN4"/>
+                        </constraints>
+                    </view>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <constraints>
+                <constraint firstItem="Mov-x9-bli" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" constant="5" id="6k4-gS-Dy6"/>
+                <constraint firstAttribute="trailing" secondItem="Mov-x9-bli" secondAttribute="trailing" constant="5" id="ayI-6S-LkZ"/>
+                <constraint firstAttribute="bottom" secondItem="Mov-x9-bli" secondAttribute="bottom" constant="5" id="dhg-oJ-m93"/>
+                <constraint firstItem="Mov-x9-bli" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" constant="5" id="un5-Ma-tRs"/>
+            </constraints>
+            <size key="customSize" width="227" height="170"/>
+            <connections>
+                <outlet property="colorImage" destination="AOX-Sr-quy" id="PRn-mH-ORf"/>
+                <outlet property="colorView" destination="Mov-x9-bli" id="kea-9g-ugM"/>
+            </connections>
+            <point key="canvasLocation" x="274.04580152671753" y="195.77464788732397"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

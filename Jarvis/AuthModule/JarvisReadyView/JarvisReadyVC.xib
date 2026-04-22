@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="JarvisReadyVC" customModule="Jarvis" customModuleProvider="target">
+            <connections>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="d06-vg-fMH">
+                    <rect key="frame" x="0.0" y="20" width="375" height="647"/>
+                    <subviews>
+                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="tickImage" translatesAutoresizingMaskIntoConstraints="NO" id="etu-FW-GBj">
+                            <rect key="frame" x="160.5" y="246.5" width="54" height="54"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="54" id="Uqc-q0-wzO"/>
+                                <constraint firstAttribute="width" constant="54" id="YDz-S8-8IZ"/>
+                            </constraints>
+                        </imageView>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="5lf-7N-QQC">
+                            <rect key="frame" x="20" y="310.5" width="335" height="53"/>
+                            <attributedString key="attributedText">
+                                <fragment content="All set. Jarvis’s ready to assist your family">
+                                    <attributes>
+                                        <color key="NSColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <font key="NSFont" metaFont="system" size="22"/>
+                                        <paragraphStyle key="NSParagraphStyle" alignment="center" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0"/>
+                                    </attributes>
+                                </fragment>
+                            </attributedString>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="K7c-Wm-Bav">
+                            <rect key="frame" x="20" y="552" width="335" height="65"/>
+                            <color key="backgroundColor" red="0.87655574079999998" green="0.1081647798" blue="0.14455804229999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="65" id="Q2X-cp-cYc"/>
+                            </constraints>
+                            <state key="normal" title="Button"/>
+                            <buttonConfiguration key="configuration" style="plain">
+                                <attributedString key="attributedTitle">
+                                    <fragment content="Done">
+                                        <attributes>
+                                            <font key="NSFont" metaFont="system" size="20"/>
+                                        </attributes>
+                                    </fragment>
+                                </attributedString>
+                                <color key="baseForegroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </buttonConfiguration>
+                            <userDefinedRuntimeAttributes>
+                                <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                    <real key="value" value="15"/>
+                                </userDefinedRuntimeAttribute>
+                            </userDefinedRuntimeAttributes>
+                            <connections>
+                                <action selector="btnDoneAction:" destination="-1" eventType="touchUpInside" id="LFW-wg-Vnv"/>
+                            </connections>
+                        </button>
+                    </subviews>
+                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstItem="5lf-7N-QQC" firstAttribute="leading" secondItem="d06-vg-fMH" secondAttribute="leading" constant="20" id="8Qy-LO-39F"/>
+                        <constraint firstAttribute="trailing" secondItem="K7c-Wm-Bav" secondAttribute="trailing" constant="20" id="IMH-Y7-dTk"/>
+                        <constraint firstItem="5lf-7N-QQC" firstAttribute="top" secondItem="etu-FW-GBj" secondAttribute="bottom" constant="10" id="IUT-vC-bMB"/>
+                        <constraint firstAttribute="trailing" secondItem="5lf-7N-QQC" secondAttribute="trailing" constant="20" id="Tzw-Uo-KAU"/>
+                        <constraint firstItem="etu-FW-GBj" firstAttribute="centerY" secondItem="d06-vg-fMH" secondAttribute="centerY" constant="-50" id="VAJ-b4-gGt"/>
+                        <constraint firstItem="etu-FW-GBj" firstAttribute="centerX" secondItem="d06-vg-fMH" secondAttribute="centerX" id="chW-eY-wc0"/>
+                        <constraint firstItem="K7c-Wm-Bav" firstAttribute="leading" secondItem="d06-vg-fMH" secondAttribute="leading" constant="20" id="ey8-bU-LtQ"/>
+                        <constraint firstAttribute="bottom" secondItem="K7c-Wm-Bav" secondAttribute="bottom" constant="30" id="ijc-kE-Yu4"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="fnl-2z-Ty3"/>
+            <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+            <constraints>
+                <constraint firstItem="d06-vg-fMH" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="NFT-d2-Nvg"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="bottom" secondItem="d06-vg-fMH" secondAttribute="bottom" id="UXf-2x-0Tf"/>
+                <constraint firstItem="d06-vg-fMH" firstAttribute="top" secondItem="fnl-2z-Ty3" secondAttribute="top" id="dAF-Ui-ZLa"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="d06-vg-fMH" secondAttribute="trailing" id="xfe-g9-h9C"/>
+            </constraints>
+            <point key="canvasLocation" x="86" y="20"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="tickImage" width="54" height="54"/>
+    </resources>
+</document>

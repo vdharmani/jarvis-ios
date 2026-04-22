@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Nunito-VariableFont_wght.ttf">
+            <string>Nunito-Regular</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" rowHeight="179" id="KGk-i7-Jjw" customClass="EventTVC" customModule="Jarvis" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="466" height="179"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="466" height="179"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="8ju-eh-STM">
+                        <rect key="frame" x="0.0" y="0.0" width="466" height="159"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Carnival Night Festival" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="7uF-cM-Hqu">
+                                <rect key="frame" x="20" y="10" width="426" height="18"/>
+                                <fontDescription key="fontDescription" name=".AppleSystemUIFont" family=".AppleSystemUIFont" pointSize="15"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <stackView opaque="NO" contentMode="scaleToFill" alignment="top" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="87n-R8-Eny">
+                                <rect key="frame" x="20" y="38" width="426" height="15"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="location" translatesAutoresizingMaskIntoConstraints="NO" id="P9M-dB-GrD">
+                                        <rect key="frame" x="0.0" y="0.0" width="8" height="15"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="15" id="cY4-to-CRa"/>
+                                            <constraint firstAttribute="width" constant="8" id="eYz-Ve-pBa"/>
+                                        </constraints>
+                                    </imageView>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Garden Hotel, Montego Bay (1.5 Km)  " lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="YJG-Fq-l5f">
+                                        <rect key="frame" x="13" y="0.0" width="413" height="11"/>
+                                        <fontDescription key="fontDescription" name=".AppleSystemUIFont" family=".AppleSystemUIFont" pointSize="9"/>
+                                        <color key="textColor" white="0.66666666666666663" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                            </stackView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="An event is a planned occasion or activity, often involving a large group of people.. " lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="CIQ-Xn-W7I">
+                                <rect key="frame" x="20" y="58" width="426" height="12"/>
+                                <fontDescription key="fontDescription" name=".AppleSystemUIFont" family=".AppleSystemUIFont" pointSize="10"/>
+                                <color key="textColor" red="0.61568635699999996" green="0.61568629740000003" blue="0.61568635699999996" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="EJd-HM-w9Q">
+                                <rect key="frame" x="20" y="80" width="426" height="1"/>
+                                <color key="backgroundColor" red="0.16356155280000001" green="0.19966349010000001" blue="0.22476926450000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="1" id="GMh-1U-cTY"/>
+                                </constraints>
+                            </view>
+                            <stackView opaque="NO" contentMode="scaleToFill" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="XsN-EX-Dg3">
+                                <rect key="frame" x="20" y="96" width="136.66666666666666" height="10"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="calendar" translatesAutoresizingMaskIntoConstraints="NO" id="fcu-Ag-th0">
+                                        <rect key="frame" x="0.0" y="0.0" width="10" height="10"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="10" id="Wwo-2l-2Zw"/>
+                                            <constraint firstAttribute="height" constant="10" id="pKC-rX-DgV"/>
+                                        </constraints>
+                                    </imageView>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="25th Sept 2018 - 28th Sept 2018" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="r3E-MQ-1no">
+                                        <rect key="frame" x="15.000000000000007" y="0.0" width="121.66666666666669" height="10"/>
+                                        <fontDescription key="fontDescription" name="Nunito-Regular" family="Nunito" pointSize="8"/>
+                                        <color key="textColor" red="0.70588243009999996" green="0.70588237050000002" blue="0.70588243009999996" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                            </stackView>
+                            <stackView opaque="NO" contentMode="scaleToFill" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="3fc-oI-ciT">
+                                <rect key="frame" x="352.66666666666669" y="96" width="93.333333333333314" height="10"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="clock" translatesAutoresizingMaskIntoConstraints="NO" id="aMV-Sr-OOy">
+                                        <rect key="frame" x="0.0" y="0.0" width="10" height="10"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="10" id="4m1-2M-930"/>
+                                            <constraint firstAttribute="width" constant="10" id="vfQ-Df-ucN"/>
+                                        </constraints>
+                                    </imageView>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="06:00 AM - 08:00 PM" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Qtn-P2-NEJ">
+                                        <rect key="frame" x="15" y="0.0" width="78.333333333333329" height="10"/>
+                                        <fontDescription key="fontDescription" name="Nunito-Regular" family="Nunito" pointSize="8"/>
+                                        <color key="textColor" red="0.70588243009999996" green="0.70588237050000002" blue="0.70588243009999996" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <color key="backgroundColor" red="0.069159872829999997" green="0.10936566440000001" blue="0.13857927919999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="3fc-oI-ciT" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="XsN-EX-Dg3" secondAttribute="trailing" constant="20" id="4fv-H9-uGL"/>
+                            <constraint firstItem="87n-R8-Eny" firstAttribute="leading" secondItem="7uF-cM-Hqu" secondAttribute="leading" id="5bn-gh-Edt"/>
+                            <constraint firstItem="7uF-cM-Hqu" firstAttribute="top" secondItem="8ju-eh-STM" secondAttribute="top" constant="10" id="EmL-7i-IYl"/>
+                            <constraint firstItem="87n-R8-Eny" firstAttribute="trailing" secondItem="7uF-cM-Hqu" secondAttribute="trailing" id="F1x-jG-3OY"/>
+                            <constraint firstItem="87n-R8-Eny" firstAttribute="top" secondItem="7uF-cM-Hqu" secondAttribute="bottom" constant="10" id="GL4-cQ-XwJ"/>
+                            <constraint firstItem="CIQ-Xn-W7I" firstAttribute="top" secondItem="87n-R8-Eny" secondAttribute="bottom" constant="5" id="J6P-TU-3pA"/>
+                            <constraint firstAttribute="trailing" secondItem="3fc-oI-ciT" secondAttribute="trailing" constant="20" id="K57-Im-MO6"/>
+                            <constraint firstAttribute="trailing" secondItem="7uF-cM-Hqu" secondAttribute="trailing" constant="20" id="QK2-TU-hBb"/>
+                            <constraint firstItem="CIQ-Xn-W7I" firstAttribute="trailing" secondItem="87n-R8-Eny" secondAttribute="trailing" id="Sqq-E8-Xtw"/>
+                            <constraint firstItem="EJd-HM-w9Q" firstAttribute="top" secondItem="CIQ-Xn-W7I" secondAttribute="bottom" constant="10" id="TQP-Jq-M8f"/>
+                            <constraint firstItem="EJd-HM-w9Q" firstAttribute="leading" secondItem="CIQ-Xn-W7I" secondAttribute="leading" id="gHm-JC-Yde"/>
+                            <constraint firstItem="EJd-HM-w9Q" firstAttribute="trailing" secondItem="CIQ-Xn-W7I" secondAttribute="trailing" id="gzU-Em-7K6"/>
+                            <constraint firstItem="3fc-oI-ciT" firstAttribute="centerY" secondItem="XsN-EX-Dg3" secondAttribute="centerY" id="izO-6F-uWN"/>
+                            <constraint firstItem="XsN-EX-Dg3" firstAttribute="top" secondItem="EJd-HM-w9Q" secondAttribute="bottom" constant="15" id="jD7-1Y-qpD"/>
+                            <constraint firstItem="7uF-cM-Hqu" firstAttribute="leading" secondItem="8ju-eh-STM" secondAttribute="leading" constant="20" id="pAs-Sj-n8D"/>
+                            <constraint firstItem="CIQ-Xn-W7I" firstAttribute="leading" secondItem="87n-R8-Eny" secondAttribute="leading" id="sek-S0-tf8"/>
+                            <constraint firstAttribute="bottom" relation="greaterThanOrEqual" secondItem="XsN-EX-Dg3" secondAttribute="bottom" constant="20" id="wO7-lV-tgp"/>
+                            <constraint firstItem="XsN-EX-Dg3" firstAttribute="leading" secondItem="8ju-eh-STM" secondAttribute="leading" constant="20" id="ypf-SN-jk7"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                <real key="value" value="17"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                </subviews>
+                <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                <constraints>
+                    <constraint firstAttribute="trailing" secondItem="8ju-eh-STM" secondAttribute="trailing" id="Lqh-sG-DYw"/>
+                    <constraint firstItem="8ju-eh-STM" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" id="URz-RN-upt"/>
+                    <constraint firstAttribute="bottom" secondItem="8ju-eh-STM" secondAttribute="bottom" constant="20" id="jbE-xV-KsW"/>
+                    <constraint firstItem="8ju-eh-STM" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" id="rE3-MY-sGR"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="lblDescription" destination="CIQ-Xn-W7I" id="wTh-5d-ceu"/>
+                <outlet property="lblLocation" destination="YJG-Fq-l5f" id="ihR-DE-HkZ"/>
+                <outlet property="lblTitle" destination="7uF-cM-Hqu" id="bx7-Zx-JYy"/>
+                <outlet property="startEndDate" destination="r3E-MQ-1no" id="3RG-4b-Q3a"/>
+                <outlet property="startEndTimeLbl" destination="Qtn-P2-NEJ" id="Omj-Av-gyb"/>
+            </connections>
+            <point key="canvasLocation" x="196.94656488549617" y="67.25352112676056"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="calendar" width="8" height="8"/>
+        <image name="clock" width="9" height="9"/>
+        <image name="location" width="7.3333334922790527" height="9"/>
+    </resources>
+</document>

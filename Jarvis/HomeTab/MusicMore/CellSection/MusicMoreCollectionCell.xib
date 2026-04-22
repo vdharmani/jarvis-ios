@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" id="gTV-IL-0wX" customClass="MusicMoreCollectionCell" customModule="Jarvis" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="216" height="205"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="216" height="205"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="ysH-7g-uJ3">
+                        <rect key="frame" x="0.0" y="0.0" width="216" height="205"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="perfect" translatesAutoresizingMaskIntoConstraints="NO" id="c0G-Ac-vpZ">
+                                <rect key="frame" x="10" y="5" width="196" height="100"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="100" id="inF-2G-BWd"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                        <real key="value" value="5"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Shape of  you" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="RMj-el-j0U">
+                                <rect key="frame" x="10" y="133" width="196" height="15.5"/>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <fontDescription key="fontDescription" name="DMSans24pt-Regular" family="DM Sans 24pt" pointSize="13"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="JO9-ol-8Ah">
+                                <rect key="frame" x="10" y="110" width="196" height="18"/>
+                                <attributedString key="attributedText">
+                                    <fragment content="Shape">
+                                        <attributes>
+                                            <color key="NSColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                            <font key="NSFont" metaFont="system" size="15"/>
+                                            <paragraphStyle key="NSParagraphStyle" alignment="natural" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0"/>
+                                        </attributes>
+                                    </fragment>
+                                </attributedString>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="JO9-ol-8Ah" firstAttribute="top" secondItem="c0G-Ac-vpZ" secondAttribute="bottom" constant="5" id="1Ug-ez-m0b"/>
+                            <constraint firstItem="RMj-el-j0U" firstAttribute="leading" secondItem="ysH-7g-uJ3" secondAttribute="leading" constant="10" id="3RS-fa-8Vt"/>
+                            <constraint firstItem="c0G-Ac-vpZ" firstAttribute="top" secondItem="ysH-7g-uJ3" secondAttribute="top" constant="5" id="874-F5-xxh"/>
+                            <constraint firstItem="RMj-el-j0U" firstAttribute="top" secondItem="JO9-ol-8Ah" secondAttribute="bottom" constant="5" id="9HY-Rz-lSz"/>
+                            <constraint firstItem="JO9-ol-8Ah" firstAttribute="leading" secondItem="c0G-Ac-vpZ" secondAttribute="leading" id="GOI-vX-Wmt"/>
+                            <constraint firstAttribute="trailing" secondItem="c0G-Ac-vpZ" secondAttribute="trailing" constant="10" id="Q5c-pt-I4c"/>
+                            <constraint firstItem="JO9-ol-8Ah" firstAttribute="trailing" secondItem="c0G-Ac-vpZ" secondAttribute="trailing" id="cgN-zA-th1"/>
+                            <constraint firstItem="c0G-Ac-vpZ" firstAttribute="leading" secondItem="ysH-7g-uJ3" secondAttribute="leading" constant="10" id="riE-sk-Rlo"/>
+                            <constraint firstAttribute="trailing" secondItem="RMj-el-j0U" secondAttribute="trailing" constant="10" id="w1e-Km-hBc"/>
+                        </constraints>
+                    </view>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <constraints>
+                <constraint firstItem="ysH-7g-uJ3" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="4c6-oM-Njo"/>
+                <constraint firstAttribute="bottom" secondItem="ysH-7g-uJ3" secondAttribute="bottom" id="K8S-zN-1fj"/>
+                <constraint firstAttribute="trailing" secondItem="ysH-7g-uJ3" secondAttribute="trailing" id="mYX-83-puG"/>
+                <constraint firstItem="ysH-7g-uJ3" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="nT6-hF-ZFe"/>
+            </constraints>
+            <size key="customSize" width="216" height="205"/>
+            <connections>
+                <outlet property="artistNameLbl" destination="RMj-el-j0U" id="OKx-Al-rDM"/>
+                <outlet property="musicImage" destination="c0G-Ac-vpZ" id="Dgt-jm-pSv"/>
+                <outlet property="songNameLbl" destination="JO9-ol-8Ah" id="dHP-7Q-ps3"/>
+            </connections>
+            <point key="canvasLocation" x="123.2" y="1.3493253373313345"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="perfect" width="137" height="137"/>
+    </resources>
+</document>

@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Nunito-Bold.ttf">
+            <string>Nunito-Bold</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="AllowNotificationVC" customModule="Jarvis" customModuleProvider="target">
+            <connections>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="O1U-g9-bcq">
+                    <rect key="frame" x="0.0" y="20" width="375" height="647"/>
+                    <subviews>
+                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="vMU-Ht-2cD">
+                            <rect key="frame" x="0.0" y="0.0" width="375" height="647"/>
+                            <subviews>
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Voice ID" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Nkm-wa-G30">
+                                    <rect key="frame" x="20" y="20" width="335" height="20.5"/>
+                                    <fontDescription key="fontDescription" name="Nunito-Bold" family="Nunito" pointSize="15"/>
+                                    <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    <nil key="highlightedColor"/>
+                                </label>
+                                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="notification" translatesAutoresizingMaskIntoConstraints="NO" id="kpc-y7-RuQ">
+                                    <rect key="frame" x="20" y="50.5" width="80" height="80"/>
+                                    <constraints>
+                                        <constraint firstAttribute="width" constant="80" id="KZu-xw-xL2"/>
+                                        <constraint firstAttribute="height" constant="80" id="PPj-lR-Qsc"/>
+                                    </constraints>
+                                </imageView>
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Allow notifications?" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="kP8-ah-0a2">
+                                    <rect key="frame" x="20" y="145.5" width="335" height="30.5"/>
+                                    <fontDescription key="fontDescription" name="Nunito-Bold" family="Nunito" pointSize="22"/>
+                                    <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    <nil key="highlightedColor"/>
+                                </label>
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Lgp-wf-P7a">
+                                    <rect key="frame" x="20" y="191" width="335" height="67"/>
+                                    <attributedString key="attributedText">
+                                        <fragment>
+                                            <string key="content">This allows Jarvis to notify you when you have calls, messages and other alerts from Jarvis. You can manage your Jarvis notifications by going to Settings in the Jarvis app.</string>
+                                            <attributes>
+                                                <color key="NSColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <font key="NSFont" metaFont="system" size="14"/>
+                                            </attributes>
+                                        </fragment>
+                                    </attributedString>
+                                    <nil key="highlightedColor"/>
+                                </label>
+                                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="leading" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="mG3-HK-Uce">
+                                    <rect key="frame" x="20" y="273" width="335" height="30"/>
+                                    <constraints>
+                                        <constraint firstAttribute="height" constant="30" id="XIR-X5-a5V"/>
+                                    </constraints>
+                                    <fontDescription key="fontDescription" name="Nunito-Bold" family="Nunito" pointSize="16"/>
+                                    <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                    <state key="normal" title="Learn More">
+                                        <color key="titleColor" red="0.87655574079999998" green="0.1081647798" blue="0.14455804229999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                    </state>
+                                    <connections>
+                                        <action selector="btnLearnMoreAction:" destination="-1" eventType="touchUpInside" id="Dir-ow-Ibf"/>
+                                    </connections>
+                                </button>
+                                <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="22" translatesAutoresizingMaskIntoConstraints="NO" id="AHC-yU-pQK">
+                                    <rect key="frame" x="20" y="537" width="335" height="60"/>
+                                    <subviews>
+                                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" hasAttributedTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="50U-0E-aQa">
+                                            <rect key="frame" x="0.0" y="0.0" width="156.5" height="60"/>
+                                            <color key="backgroundColor" red="0.2463567257" green="0.0050472682339999997" blue="0.016936762260000002" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                            <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                            <state key="normal">
+                                                <attributedString key="attributedTitle">
+                                                    <fragment content="No">
+                                                        <attributes>
+                                                            <color key="NSColor" red="0.87655574079999998" green="0.1081647798" blue="0.14455804229999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                            <font key="NSFont" metaFont="system" size="21"/>
+                                                        </attributes>
+                                                    </fragment>
+                                                </attributedString>
+                                            </state>
+                                            <userDefinedRuntimeAttributes>
+                                                <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                                    <real key="value" value="15"/>
+                                                </userDefinedRuntimeAttribute>
+                                            </userDefinedRuntimeAttributes>
+                                            <connections>
+                                                <action selector="btnNoAction:" destination="-1" eventType="touchUpInside" id="lsZ-er-Aig"/>
+                                            </connections>
+                                        </button>
+                                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" hasAttributedTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="VGX-eO-poH">
+                                            <rect key="frame" x="178.5" y="0.0" width="156.5" height="60"/>
+                                            <color key="backgroundColor" red="0.87655574079999998" green="0.1081647798" blue="0.14455804229999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                            <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                            <state key="normal">
+                                                <attributedString key="attributedTitle">
+                                                    <fragment content="Yes">
+                                                        <attributes>
+                                                            <color key="NSColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                            <font key="NSFont" metaFont="system" size="21"/>
+                                                        </attributes>
+                                                    </fragment>
+                                                </attributedString>
+                                            </state>
+                                            <userDefinedRuntimeAttributes>
+                                                <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                                    <real key="value" value="15"/>
+                                                </userDefinedRuntimeAttribute>
+                                            </userDefinedRuntimeAttributes>
+                                            <connections>
+                                                <action selector="btnYesAction:" destination="-1" eventType="touchUpInside" id="eD3-kq-EzF"/>
+                                            </connections>
+                                        </button>
+                                    </subviews>
+                                    <constraints>
+                                        <constraint firstAttribute="height" constant="60" id="cgf-SZ-ehC"/>
+                                    </constraints>
+                                </stackView>
+                            </subviews>
+                            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <constraints>
+                                <constraint firstAttribute="bottom" secondItem="AHC-yU-pQK" secondAttribute="bottom" constant="50" id="5JS-EN-jW5"/>
+                                <constraint firstAttribute="trailing" secondItem="AHC-yU-pQK" secondAttribute="trailing" constant="20" id="AE7-AQ-ONQ"/>
+                                <constraint firstAttribute="trailing" secondItem="Nkm-wa-G30" secondAttribute="trailing" constant="20" id="FP3-hN-9nA"/>
+                                <constraint firstItem="kP8-ah-0a2" firstAttribute="leading" secondItem="Nkm-wa-G30" secondAttribute="leading" id="FRC-CW-YQZ"/>
+                                <constraint firstItem="mG3-HK-Uce" firstAttribute="top" secondItem="Lgp-wf-P7a" secondAttribute="bottom" constant="15" id="FdN-n7-MUs"/>
+                                <constraint firstItem="AHC-yU-pQK" firstAttribute="leading" secondItem="vMU-Ht-2cD" secondAttribute="leading" constant="20" id="Geh-kL-VuZ"/>
+                                <constraint firstItem="Nkm-wa-G30" firstAttribute="leading" secondItem="vMU-Ht-2cD" secondAttribute="leading" constant="20" id="Ifj-Mb-Y2g"/>
+                                <constraint firstAttribute="trailing" secondItem="kP8-ah-0a2" secondAttribute="trailing" constant="20" id="UQ6-g7-E2s"/>
+                                <constraint firstItem="kpc-y7-RuQ" firstAttribute="leading" secondItem="Nkm-wa-G30" secondAttribute="leading" id="XJn-Gj-4pg"/>
+                                <constraint firstItem="kP8-ah-0a2" firstAttribute="top" secondItem="kpc-y7-RuQ" secondAttribute="bottom" constant="15" id="XSz-cx-UjS"/>
+                                <constraint firstItem="mG3-HK-Uce" firstAttribute="leading" secondItem="Lgp-wf-P7a" secondAttribute="leading" id="bdD-ua-1AO"/>
+                                <constraint firstItem="Lgp-wf-P7a" firstAttribute="leading" secondItem="kP8-ah-0a2" secondAttribute="leading" id="gfi-rC-kWe"/>
+                                <constraint firstItem="Nkm-wa-G30" firstAttribute="top" secondItem="vMU-Ht-2cD" secondAttribute="top" constant="20" id="sj2-Oa-Fsk"/>
+                                <constraint firstItem="Lgp-wf-P7a" firstAttribute="top" secondItem="kP8-ah-0a2" secondAttribute="bottom" constant="15" id="sji-vL-WnX"/>
+                                <constraint firstItem="Lgp-wf-P7a" firstAttribute="trailing" secondItem="kP8-ah-0a2" secondAttribute="trailing" id="v05-TS-qpt"/>
+                                <constraint firstItem="mG3-HK-Uce" firstAttribute="trailing" secondItem="Lgp-wf-P7a" secondAttribute="trailing" id="zGI-Qd-JQV"/>
+                                <constraint firstItem="kpc-y7-RuQ" firstAttribute="top" secondItem="Nkm-wa-G30" secondAttribute="bottom" constant="10" id="zyn-vz-Z3Q"/>
+                            </constraints>
+                        </view>
+                    </subviews>
+                    <constraints>
+                        <constraint firstItem="vMU-Ht-2cD" firstAttribute="height" secondItem="O1U-g9-bcq" secondAttribute="height" id="FnP-2i-MfZ"/>
+                        <constraint firstAttribute="bottom" secondItem="vMU-Ht-2cD" secondAttribute="bottom" id="LvY-gX-VXq"/>
+                        <constraint firstItem="vMU-Ht-2cD" firstAttribute="width" secondItem="O1U-g9-bcq" secondAttribute="width" id="f6V-ec-f5q"/>
+                        <constraint firstItem="vMU-Ht-2cD" firstAttribute="leading" secondItem="O1U-g9-bcq" secondAttribute="leading" id="m09-cz-G6M"/>
+                        <constraint firstItem="vMU-Ht-2cD" firstAttribute="top" secondItem="O1U-g9-bcq" secondAttribute="top" id="pow-0R-hs6"/>
+                        <constraint firstAttribute="trailing" secondItem="vMU-Ht-2cD" secondAttribute="trailing" id="u82-Xa-nHF"/>
+                    </constraints>
+                </scrollView>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="fnl-2z-Ty3"/>
+            <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+            <constraints>
+                <constraint firstItem="O1U-g9-bcq" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="Gae-7l-tmY"/>
+                <constraint firstItem="O1U-g9-bcq" firstAttribute="top" secondItem="fnl-2z-Ty3" secondAttribute="top" id="LED-Zq-Fhp"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="O1U-g9-bcq" secondAttribute="trailing" id="hbU-Vr-PnB"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="bottom" secondItem="O1U-g9-bcq" secondAttribute="bottom" id="izc-mn-wa5"/>
+            </constraints>
+            <point key="canvasLocation" x="85.599999999999994" y="19.340329835082461"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="notification" width="80" height="80"/>
+    </resources>
+</document>

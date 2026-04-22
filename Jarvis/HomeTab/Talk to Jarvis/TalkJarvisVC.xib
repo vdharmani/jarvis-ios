@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="TalkJarvisVC" customModule="Jarvis" customModuleProvider="target">
+            <connections>
+                <outlet property="learnLbl" destination="HnH-Fp-uMu" id="pfM-Es-1mZ"/>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Ellipse 12112" translatesAutoresizingMaskIntoConstraints="NO" id="y2o-tF-L1Y">
+                    <rect key="frame" x="30" y="50" width="60" height="60"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="60" id="YSe-qy-3iT"/>
+                        <constraint firstAttribute="width" constant="60" id="kid-df-QGr"/>
+                    </constraints>
+                </imageView>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="7Zc-nz-30R">
+                    <rect key="frame" x="30" y="140" width="330" height="29"/>
+                    <attributedString key="attributedText">
+                        <fragment content="Talk to Jarvis on the go">
+                            <attributes>
+                                <color key="NSColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <font key="NSFont" metaFont="system" size="24"/>
+                                <paragraphStyle key="NSParagraphStyle" alignment="natural" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0"/>
+                            </attributes>
+                        </fragment>
+                    </attributedString>
+                    <nil key="highlightedColor"/>
+                </label>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="H5m-ww-r97">
+                    <rect key="frame" x="30" y="189" width="325" height="38.5"/>
+                    <attributedString key="attributedText">
+                        <fragment content="Get Jarvis responses and location-based results in your app. Simply say “Jarvis”.">
+                            <attributes>
+                                <color key="NSColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <font key="NSFont" metaFont="system" size="16"/>
+                            </attributes>
+                        </fragment>
+                    </attributedString>
+                    <nil key="highlightedColor"/>
+                </label>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="9gM-0W-E8A">
+                    <rect key="frame" x="30" y="243.5" width="325" height="57.5"/>
+                    <attributedString key="attributedText">
+                        <fragment content="To use hands free, ensure the Jarvis app is on your screen, then say “Jarvis”. You can turn it off in settings anytime.">
+                            <attributes>
+                                <color key="NSColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <font key="NSFont" metaFont="system" size="16"/>
+                                <real key="NSKern" value="0.0"/>
+                                <paragraphStyle key="NSParagraphStyle" alignment="natural" lineBreakMode="wordWrapping" baseWritingDirection="leftToRight" defaultTabInterval="36" tighteningFactorForTruncation="0.0">
+                                    <tabStops/>
+                                </paragraphStyle>
+                                <color key="NSStrokeColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <real key="NSStrokeWidth" value="0.0"/>
+                            </attributes>
+                        </fragment>
+                    </attributedString>
+                    <nil key="highlightedColor"/>
+                </label>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="HnH-Fp-uMu" userLabel="To get started, allow Jarvis to access your microphone and location. Learn more">
+                    <rect key="frame" x="30" y="311" width="325" height="38.5"/>
+                    <attributedString key="attributedText">
+                        <fragment content="To get started, allow Jarvis to access your microphone and location. ">
+                            <attributes>
+                                <color key="NSColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <font key="NSFont" metaFont="system" size="16"/>
+                                <real key="NSKern" value="0.0"/>
+                                <paragraphStyle key="NSParagraphStyle" alignment="natural" lineBreakMode="wordWrapping" baseWritingDirection="leftToRight" defaultTabInterval="36" tighteningFactorForTruncation="0.0">
+                                    <tabStops/>
+                                </paragraphStyle>
+                                <color key="NSStrokeColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <real key="NSStrokeWidth" value="0.0"/>
+                            </attributes>
+                        </fragment>
+                    </attributedString>
+                    <nil key="highlightedColor"/>
+                </label>
+                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" hasAttributedTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="bip-9C-lDS">
+                    <rect key="frame" x="20" y="582" width="335" height="65"/>
+                    <color key="backgroundColor" red="0.8784313725490196" green="0.10588235294117647" blue="0.14509803921568626" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="65" id="HZ7-xw-URc"/>
+                    </constraints>
+                    <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                    <state key="normal">
+                        <attributedString key="attributedTitle">
+                            <fragment content="Continue">
+                                <attributes>
+                                    <font key="NSFont" metaFont="system" size="20"/>
+                                    <paragraphStyle key="NSParagraphStyle" alignment="natural" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0"/>
+                                </attributes>
+                            </fragment>
+                        </attributedString>
+                    </state>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                            <real key="value" value="15"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="btnContinue:" destination="-1" eventType="touchUpInside" id="AXT-vB-lIy"/>
+                    </connections>
+                </button>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="fnl-2z-Ty3"/>
+            <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="HnH-Fp-uMu" firstAttribute="leading" secondItem="9gM-0W-E8A" secondAttribute="leading" id="1mt-4j-SsJ"/>
+                <constraint firstItem="bip-9C-lDS" firstAttribute="top" relation="greaterThanOrEqual" secondItem="HnH-Fp-uMu" secondAttribute="bottom" constant="20" id="1zM-Cc-QGw"/>
+                <constraint firstItem="y2o-tF-L1Y" firstAttribute="top" secondItem="fnl-2z-Ty3" secondAttribute="top" constant="30" id="2XN-fM-DxJ"/>
+                <constraint firstItem="H5m-ww-r97" firstAttribute="top" secondItem="7Zc-nz-30R" secondAttribute="bottom" constant="20" id="BcZ-QS-9lE"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="7Zc-nz-30R" secondAttribute="trailing" constant="15" id="CKX-fu-aJG"/>
+                <constraint firstItem="bip-9C-lDS" firstAttribute="centerX" secondItem="fnl-2z-Ty3" secondAttribute="centerX" id="D1Y-1A-hDD"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="bip-9C-lDS" secondAttribute="trailing" constant="20" id="Dpa-hX-CL9"/>
+                <constraint firstItem="H5m-ww-r97" firstAttribute="leading" secondItem="7Zc-nz-30R" secondAttribute="leading" id="Dvu-a1-ySd"/>
+                <constraint firstItem="HnH-Fp-uMu" firstAttribute="top" secondItem="9gM-0W-E8A" secondAttribute="bottom" constant="10" id="FWu-Oe-pj2"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="bottom" secondItem="bip-9C-lDS" secondAttribute="bottom" constant="20" id="RqI-tD-3bE"/>
+                <constraint firstItem="9gM-0W-E8A" firstAttribute="top" secondItem="H5m-ww-r97" secondAttribute="bottom" constant="16" id="S7z-64-V57"/>
+                <constraint firstItem="HnH-Fp-uMu" firstAttribute="trailing" secondItem="9gM-0W-E8A" secondAttribute="trailing" id="Tuj-1q-u1t"/>
+                <constraint firstItem="y2o-tF-L1Y" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" constant="30" id="WC9-a7-Nbn"/>
+                <constraint firstItem="bip-9C-lDS" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" constant="20" id="Yh8-Ke-dkw"/>
+                <constraint firstItem="7Zc-nz-30R" firstAttribute="top" secondItem="y2o-tF-L1Y" secondAttribute="bottom" constant="30" id="g50-Kc-Hr7"/>
+                <constraint firstItem="9gM-0W-E8A" firstAttribute="leading" secondItem="H5m-ww-r97" secondAttribute="leading" id="k4F-nr-lIP"/>
+                <constraint firstItem="7Zc-nz-30R" firstAttribute="leading" secondItem="y2o-tF-L1Y" secondAttribute="leading" id="t54-Uc-vK3"/>
+                <constraint firstItem="9gM-0W-E8A" firstAttribute="trailing" secondItem="H5m-ww-r97" secondAttribute="trailing" id="uYT-YN-C1H"/>
+                <constraint firstAttribute="trailing" secondItem="H5m-ww-r97" secondAttribute="trailing" constant="20" id="xsQ-mB-Fp0"/>
+            </constraints>
+            <point key="canvasLocation" x="-4" y="-11"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="Ellipse 12112" width="72" height="72"/>
+    </resources>
+</document>
